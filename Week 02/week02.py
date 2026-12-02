@@ -57,6 +57,6 @@ class HarmonicOscillator():
         ax.axhline(self.kT, color="gray", linestyle="--", label=f"$k_BT$ = {self.kT}")
         ax.set_xlabel("x")
         ax.set_ylabel("V(x)")
-        ax.set_title("Harmonic potential k = {self.k}")
+        ax.set_title(f"Harmonic potential k = {self.k}")
         ax.legend()
         return ax
